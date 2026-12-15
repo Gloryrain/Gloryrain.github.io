@@ -49,17 +49,11 @@ cv:
         url: https://doi.org/10.1115/1.4071776
 
     Presentations:
-      - title: "Geometric Nonlinearity as an Information Amplifier: Non-Destructive Stiffness Characterization of Functionally Graded Beams"
-        authors:
-          - Zhang-Sheng Pan
-        publisher: The 1st International Workshop on Scientific Machine Learning and Large Models in Civil Engineering (SMLLM 2026), The Hong Kong Polytechnic University (In-person Oral Presentation)
-        releaseDate: 2026-07
+      - label: SMLLM 2026 (Jul 2026, Hong Kong)
+        details: "In-person Oral Presentation at The 1st International Workshop on Scientific Machine Learning and Large Models in Civil Engineering (The Hong Kong Polytechnic University): Geometric Nonlinearity as an Information Amplifier: Non-Destructive Stiffness Characterization of Functionally Graded Beams."
 
-      - title: Re-programmable energy dissipation mechanical metamaterial struts via elastic tailoring (Collaborative Group Work)
-        authors:
-          - Zhang-Sheng Pan
-        publisher: The 4th International Nonlinear Dynamics Conference (NODYCON 2025), Stevens Institute of Technology (Online Oral Presentation)
-        releaseDate: 2025-06
+      - label: NODYCON 2025 (Jun 2025, Online)
+        details: "Online Oral Presentation at The 4th International Nonlinear Dynamics Conference (Stevens Institute of Technology), presenting collaborative group work: Re-programmable energy dissipation mechanical metamaterial struts via elastic tailoring."
 
     Interests:
       - name: Structural Mechanics & NDE
