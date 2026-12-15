@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://gloryrain.github.io/sitemap.xml
